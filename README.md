@@ -3,7 +3,7 @@
 **Individual Course Portfolio · Houston Community College (HCC)**
 
 ## About me
-I'm Andrew Kuruvilla, a student at Houston Community College in Houston, Texas, graduating in Spring 2027 with a Bachelor of Applied Technology in Artificial Intelligence and Robotics. I earned my Associate in Applied Science in Artificial Intelligence from HCC in August 2025 and am applying to graduate programs at the University of Houston-Downtown and Texas A&M. I'm interested in machine learning and AI, especially how ideas from neuroscience can make AI systems more efficient, adaptive, and trustworthy.
+I'm Andrew Kuruvilla, a student at Houston Community College in Houston, Texas, graduating in Spring 2027 with a Bachelor of Applied Technology in Artificial Intelligence and Robotics. I'm interested in machine learning and AI, especially how ideas from neuroscience can make AI systems more efficient, adaptive, and trustworthy.
 
 ## About this course
 ITAI 4374 explores how the brain's architecture, learning, memory, attention, and perception can inspire AI. This repository collects my labs and assignments, each with a short write-up.
